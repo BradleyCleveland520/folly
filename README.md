@@ -21,7 +21,7 @@ the performance, scalability or interface Meta's code needs. When the
 standard library provides an equivalent, we move folly and its users to 
 the standard one and keep the folly name only as long as users need it.  
     
-Performance concerns permeate much of Folly, sometimes leading to   
+Performance concerns permeate much of Folly, sometimes leading to    
 designs that are more idiosyncratic than they would otherwise be (see
 e.g. `PackedSyncPtr.h`, `SmallLocks.h`). Good performance at large 
 scale is a unifying theme in all of Folly. 
