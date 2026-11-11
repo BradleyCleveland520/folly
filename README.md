@@ -19,7 +19,7 @@ It builds on the C++ standard library and fills its gaps. We add a
 component when the standard library doesn't provide it, or doesn't meet
 the performance, scalability or interface Meta's code needs. When the 
 standard library provides an equivalent, we move folly and its users to 
-the standard one and keep the folly name only as long as users need it. 
+the standard one and keep the folly name only as long as users need it.  
     
 Performance concerns permeate much of Folly, sometimes leading to   
 designs that are more idiosyncratic than they would otherwise be (see
