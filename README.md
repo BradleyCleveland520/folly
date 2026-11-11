@@ -4,7 +4,7 @@ Folly: Foundational Open-source Library
 [![linux](https://github.com/meta/folly/actions/workflows/linux.yml/badge.svg)](https://github.com/meta/folly/actions/workflows/linux.yml)
 [![macos](https://github.com/meta/folly/actions/workflows/macos.yml/badge.svg)](https://github.com/meta/folly/actions/workflows/macos.yml)
 [![windows](https://github.com/meta/folly/actions/workflows/windows.yml/badge.svg)](https://github.com/meta/folly/actions/workflows/windows.yml)
-
+ 
 # What is `folly`?
 
 <img src=".github/logo.svg" alt="Logo Folly" width="15%" align="right" />
