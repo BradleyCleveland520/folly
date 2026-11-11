@@ -15,7 +15,7 @@ in mind. **Folly contains a variety of core library components used extensively
 at Meta**. In particular, it's often a dependency of Meta's other  
 open-source C++ efforts and a place where those projects can share code.
   
-It builds on the C++ standard library and fills its gaps. We add a
+It builds on the C++ standard library and fills its gaps. We add a 
 component when the standard library doesn't provide it, or doesn't meet
 the performance, scalability or interface Meta's code needs. When the  
 standard library provides an equivalent, we move folly and its users to 
