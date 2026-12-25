@@ -24,7 +24,7 @@ the standard one and keep the folly name only as long as users need it.
 Performance concerns permeate much of Folly, sometimes leading to  
 designs that are more idiosyncratic than they would otherwise be (see
 e.g. `PackedSyncPtr.h`, `SmallLocks.h`). Good performance at large
-scale is a unifying theme in all of Folly.
+scale is a unifying theme in all of Folly. 
 
 ## Check it out in the intro video
 [![Explain Like I’m 5: Folly](https://img.youtube.com/vi/Wr_IfOICYSs/0.jpg)](https://www.youtube.com/watch?v=Wr_IfOICYSs)
