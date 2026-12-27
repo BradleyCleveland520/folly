@@ -12,7 +12,7 @@ Folly: Foundational Open-source Library
 Folly (originally an acronym for Facebook Open-source Library) is a
 library of C++20 components designed with practicality and efficiency
 in mind. **Folly contains a variety of core library components used extensively
-at Meta**. In particular, it's often a dependency of Meta's other 
+at Meta**. In particular, it's often a dependency of Meta's other  
 open-source C++ efforts and a place where those projects can share code.
   
 It builds on the C++ standard library and fills its gaps. We add a
